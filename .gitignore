@@ -18,3 +18,10 @@ multirun/
 # 训练/服务日志与 ONNX 外部权重数据（制品由本地 train+export 再生成，见 ch03_heatsink/inference/README.md）
 *.log
 ch03_heatsink/inference/artifacts/
+
+# 制品卫生：PDF 是派生产物（由 book/*.md 生成），不入库；读者版分发走 Release asset 或外部托管。
+# 若某个 PDF 确需入库，用 `git add -f`，或在下方补一行 `!path/to/file.pdf` 例外。
+*.pdf
+
+# Cursor 本地会话状态（机器/会话相关；共享规则 .cursor/rules 不在此列，仍可入库）
+.cursor/hooks/state/
